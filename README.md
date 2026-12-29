@@ -27,11 +27,11 @@ I'm a full-stack developer building small products with AI coding agents such as
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [197億！小倉鼠打敗宮崎駿？ #Shorts](https://www.youtube.com/shorts/rYd3Hq8O_lI)
+- [《美少女戰士》35歲還在印鈔？官方開展做衣服，她憑什麼賺了35年？](https://www.youtube.com/watch?v=8O6-ua3zEeQ)
+- [《吉伊卡哇》可愛到打敗宮崎駿？197億日圓，免費漫畫怎麼變印鈔機？](https://www.youtube.com/watch?v=Swm6oW8h4Mw)
 - [LEGO樂高差點破產？一年虧19億，砍掉一切拼回全世界](https://www.youtube.com/watch?v=7vUGCcoboSg)
-- [The World's Most Beautiful Woman Only Blushes for Luffy? #shorts](https://www.youtube.com/shorts/iYFa6NWh0Yo)
-- [ATK 300 的栗子球，一拳打掉 8000 血？ #shorts #遊戲王 #栗子球 #一回殺 #決鬥 #世界有點料](https://www.youtube.com/shorts/ovHrDf1w3ww)
 - [《楓之谷》經典版開服就封2萬，外掛為什麼20年殺不死？](https://www.youtube.com/watch?v=jVDVmvBVB2w)
-- [差點被腰斬，卻救了東映？《美少女戰士》的逆襲 #shorts](https://www.youtube.com/shorts/FULQUPcmx2s)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/@%E4%B8%96%E7%95%8C%E6%9C%89%E9%BB%9E%E6%96%99)
@@ -53,11 +53,11 @@ I'm a full-stack developer building small products with AI coding agents such as
 ### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- ⬆️ Pushed to [ppgs8903/md2x-articles](https://github.com/ppgs8903/md2x-articles)
+- ⬆️ Pushed to [ppgs8903/hub](https://github.com/ppgs8903/hub)
 - ⬆️ Pushed to [ppgs8903/certfolio](https://github.com/ppgs8903/certfolio)
 - 🔀 Pull request in [ppgs8903/hub](https://github.com/ppgs8903/hub): 
 - 🐛 Issue in [ppgs8903/hub](https://github.com/ppgs8903/hub): Add Certificates to mobile dock
-- 🔀 Pull request in [ppgs8903/md2x-articles](https://github.com/ppgs8903/md2x-articles): 
-- ⭐ Starred [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
 <!-- ACTIVITY:END -->
 
 ---
