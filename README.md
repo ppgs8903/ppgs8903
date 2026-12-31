@@ -53,11 +53,11 @@ I'm a full-stack developer building small products with AI coding agents such as
 ### ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- ⭐ Starred [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)
 - 🌱 Created [ppgs8903/ppgs8903](https://github.com/ppgs8903/ppgs8903)
 - ⬆️ Pushed to [ppgs8903/md2x-articles](https://github.com/ppgs8903/md2x-articles)
 - ⬆️ Pushed to [ppgs8903/hub](https://github.com/ppgs8903/hub)
 - ⬆️ Pushed to [ppgs8903/certfolio](https://github.com/ppgs8903/certfolio)
-- 🔀 Pull request in [ppgs8903/hub](https://github.com/ppgs8903/hub): 
 <!-- ACTIVITY:END -->
 
 ---
