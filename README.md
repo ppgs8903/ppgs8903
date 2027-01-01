@@ -27,11 +27,11 @@ I'm a full-stack developer building small products with AI coding agents such as
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [197億！小倉鼠打敗宮崎駿？ #Shorts](https://www.youtube.com/shorts/rYd3Hq8O_lI)
+- [《哆啦A夢》有1963個道具，為什麼大雄用了50年還是考0分？](https://www.youtube.com/watch?v=zRnIiLi_3g8)
+- [《七龍珠》真人版爛到鳥山明親自下場？好萊塢本想拍成系列，一支就被封印](https://www.youtube.com/watch?v=k4rwLcNMZew)
+- [日本動畫電影票房王座，16年只換過3次？神隱少女→你的名字→鬼滅之刃](https://www.youtube.com/watch?v=pVXr1F7jhcA)
+- [《咒術迴戰》OP播了5,000萬次，King Gnu為什麼把一首歌做成2億次的生意？](https://www.youtube.com/watch?v=LOhNzAhQtik)
 - [《美少女戰士》35歲還在印鈔？官方開展做衣服，她憑什麼賺了35年？](https://www.youtube.com/watch?v=8O6-ua3zEeQ)
-- [《吉伊卡哇》可愛到打敗宮崎駿？197億日圓，免費漫畫怎麼變印鈔機？](https://www.youtube.com/watch?v=Swm6oW8h4Mw)
-- [LEGO樂高差點破產？一年虧19億，砍掉一切拼回全世界](https://www.youtube.com/watch?v=7vUGCcoboSg)
-- [《楓之谷》經典版開服就封2萬，外掛為什麼20年殺不死？](https://www.youtube.com/watch?v=jVDVmvBVB2w)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/@%E4%B8%96%E7%95%8C%E6%9C%89%E9%BB%9E%E6%96%99)
